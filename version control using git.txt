@@ -1,0 +1,27 @@
+Git is an open-source, local version control system, while GitHub and GitLab are web-based platforms that use Git for hosting repositories, collaboration, and managing the entire software development lifecycle (DevOps) in the cloud or on private servers. 
+Git
+[vesion control using git]
+1.git
+2.github
+3.gitlab
+ Repositry: -> 1.local(*private,pc only)
+               2.remote:->1.private
+                          2.public
+
+* Download git scm
+* margret hamilton :   (mother of modern AI)Margaret Hamilton wrote the critical flight software for NASA's Apollo program,
+ including the code that guided Apollo 11 to the Moon, pioneering software engineering and creating resilient systems that saved the mission during an overload,
+ as seen in the iconic photo of her with towering stacks of handwritten code, which is now available on GitHub. 
+*languages:- FORTRAN
+             QBASICS
+             PASCAL
+             COBOL
+*after downloading git scm using a commamnd promt (terminal) and also used poweshell crated a new file and their subfile 
+by utilizing (mkdir)and also deleting it by(rmdir)
+WHAT I LEARNED FROM SESSION:-
+*how maintain a account in github 
+* how to push our file and projects into github
+* The advantage of upgrading our github  account 
+*Researched on first commit of Linus Torvalds (“Initial revision of ‘git’, the information manager from hell”)
+on 8th of April 2005,draw back of chatgpt that reported the date of first commit as 7th 
+*how to invite collaboration in github 
